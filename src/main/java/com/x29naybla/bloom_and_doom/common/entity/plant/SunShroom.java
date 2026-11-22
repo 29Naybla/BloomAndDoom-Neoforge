@@ -19,7 +19,7 @@ public class SunShroom extends SolarPlant {
 
     //Goals and AI
     protected void registerGoals(){
-        this.goalSelector.addGoal(1, new PlantGenerateSunGoal(this, BnDSounds.SUN_SHROOM_SUN.get()));
+        this.goalSelector.addGoal(1, new PlantGenerateSunGoal(this, BnDSounds.SUN_SHROOM_GENERATE.get()));
         this.goalSelector.addGoal(2, new RandomLookAroundGoal(this));
     }
 }

@@ -156,7 +156,7 @@ public class BnDItems {
             () -> new SporeItem(new Item.Properties().stacksTo(16)));
 
     public static final DeferredItem<Item> MUSIC_DISC_WABBY_WABBO = ITEMS.register("music_disc_wabby_wabbo",
-            () -> new Item(new Item.Properties().rarity(Rarity.RARE).jukeboxPlayable(BnDSounds.WABBY_WABBO_KEY).stacksTo(1)));
+            () -> new Item(new Item.Properties().rarity(Rarity.RARE).jukeboxPlayable(BnDSounds.MUSIC_DISC_WABBY_WABBO).stacksTo(1)));
     public static final DeferredItem<Item> ALMANAC = ITEMS.register("almanac",
             () -> new AlmanacItem(new Item.Properties()));
     public static final DeferredItem<Item> BRAINZ_BANNER_PATTERN = ITEMS.register("brainz_banner_pattern",

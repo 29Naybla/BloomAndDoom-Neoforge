@@ -1,5 +1,5 @@
 {
-  "wabby_wabbo": {
+  "music_disc.wabby_wabbo": {
     "sounds": [
       {
         "name": "bloom_and_doom:records/wabby_wabbo",
@@ -7,7 +7,8 @@
       }
     ]
   },
-  "throw": {
+  "entity.plant_projectile.throw": {
+    "subtitle": "bloom_and_doom.subtitles.entity.plant_projectile.throw",
     "sounds": [
       {
         "name": "bloom_and_doom:throw1"
@@ -17,7 +18,8 @@
       }
     ]
   },
-  "splat": {
+  "entity.plant_projectile.hit": {
+    "subtitle": "bloom_and_doom.subtitles.entity.plant_projectile.hit",
     "sounds": [
       {
         "name": "bloom_and_doom:splat1"
@@ -30,8 +32,8 @@
       }
     ]
   },
-  "seed_packet_heal": {
-    "subtitle": "bloom_and_doom.subtitles.item.seed_packets.heals",
+  "item.seed_packet.heal": {
+    "subtitle": "bloom_and_doom.subtitles.item.seed_packets.heal",
     "sounds": [
       {
         "name": "bloom_and_doom:plant1"
@@ -41,8 +43,8 @@
       }
     ]
   },
-  "seed_packet_plant": {
-    "subtitle": "bloom_and_doom.subtitles.item.seed_packets.plants",
+  "item.seed_packet.plant": {
+    "subtitle": "bloom_and_doom.subtitles.item.seed_packets.plant",
     "sounds": [
       {
         "name": "bloom_and_doom:plant1"
@@ -52,8 +54,8 @@
       }
     ]
   },
-  "potted_plant_plant": {
-    "subtitle": "bloom_and_doom.subtitles.item.potted_plant.plants",
+  "item.potted_plant.plant": {
+    "subtitle": "bloom_and_doom.subtitles.item.potted_plant.plant",
     "sounds": [
       {
         "name": "bloom_and_doom:plant1"
@@ -63,7 +65,15 @@
       }
     ]
   },
-  "gardener_work": {
+  "item.watering_can.use": {
+    "subtitle": "bloom_and_doom.subtitles.item.watering_can.water",
+    "sounds": [
+      {
+        "name": "bloom_and_doom:watering"
+      }
+    ]
+  },
+  "entity.villager.work_gardener": {
     "subtitle": "bloom_and_doom.subtitles.entity.villager.work_gardener",
     "sounds": [
       {
@@ -74,8 +84,8 @@
       }
     ]
   },
-  "sunflower_sun": {
-    "subtitle": "bloom_and_doom.subtitles.entity.sunflower.generates",
+  "entity.sunflower.generate": {
+    "subtitle": "bloom_and_doom.subtitles.entity.sunflower.generate",
     "sounds": [
       {
         "name": "bloom_and_doom:throw1"
@@ -85,8 +95,8 @@
       }
     ]
   },
-  "sun_shroom_sun": {
-    "subtitle": "bloom_and_doom.subtitles.entity.sun_shroom.generates",
+  "entity.sun_shroom.generate": {
+    "subtitle": "bloom_and_doom.subtitles.entity.sun_shroom.generate",
     "sounds": [
       {
         "name": "bloom_and_doom:throw1"
@@ -96,16 +106,16 @@
       }
     ]
   },
-  "moneyfalls": {
-    "subtitle": "bloom_and_doom.subtitles.entity.marigold.generates",
+  "entity.marigold.generate": {
+    "subtitle": "bloom_and_doom.subtitles.entity.marigold.generate",
     "sounds": [
       {
-        "name": "bloom_and_doom:moneyfalls"
+        "name": "bloom_and_doom:money_falls"
       }
     ]
   },
-  "pea_shot": {
-    "subtitle": "bloom_and_doom.subtitles.entity.peashooter.shoots",
+  "entity.peashooter.shoot": {
+    "subtitle": "bloom_and_doom.subtitles.entity.peashooter.shoot",
     "sounds": [
       {
         "name": "bloom_and_doom:throw1"
@@ -115,16 +125,16 @@
       }
     ]
   },
-  "snow_pea_shot": {
-    "subtitle": "bloom_and_doom.subtitles.entity.snow_pea.shoots",
+  "entity.snow_pea.shoot": {
+    "subtitle": "bloom_and_doom.subtitles.entity.snow_pea.shoot",
     "sounds": [
       {
         "name": "bloom_and_doom:snow_pea_sparkles"
       }
     ]
   },
-  "repeater_shot": {
-    "subtitle": "bloom_and_doom.subtitles.entity.repeater.shoots",
+  "entity.repeater_shoot": {
+    "subtitle": "bloom_and_doom.subtitles.entity.repeater.shoot",
     "sounds": [
       {
         "name": "bloom_and_doom:throw1"
@@ -134,43 +144,35 @@
       }
     ]
   },
-  "puff": {
-    "subtitle": "bloom_and_doom.subtitles.entity.puff_shroom.shoots",
+  "entity.puff_shroom.shoot": {
+    "subtitle": "bloom_and_doom.subtitles.entity.puff_shroom.shoot",
     "sounds": [
       {
         "name": "bloom_and_doom:puff"
       }
     ]
   },
-  "doom": {
-    "subtitle": "bloom_and_doom.subtitles.entity.doom_shroom.explodes",
+  "entity.doom_shroom.explode": {
+    "subtitle": "bloom_and_doom.subtitles.entity.doom_shroom.explode",
     "sounds": [
       {
         "name": "bloom_and_doom:doomshroom"
       }
     ]
   },
-  "spudow": {
-    "subtitle": "bloom_and_doom.subtitles.entity.potato_mine.explodes",
+  "entity.potato_mine.explode": {
+    "subtitle": "bloom_and_doom.subtitles.entity.potato_mine.explode",
     "sounds": [
       {
         "name": "bloom_and_doom:potato_mine"
       }
     ]
   },
-  "plant_grow": {
-    "subtitle": "bloom_and_doom.subtitles.entity.plant.grows",
+  "entity.plant.grow": {
+    "subtitle": "bloom_and_doom.subtitles.entity.plant.grow",
     "sounds": [
       {
-        "name": "bloom_and_doom:plantgrow"
-      }
-    ]
-  },
-  "watering_can_use": {
-    "subtitle": "bloom_and_doom.subtitles.item.watering_can.water",
-    "sounds": [
-      {
-        "name": "bloom_and_doom:watering"
+        "name": "bloom_and_doom:plant_grow"
       }
     ]
   }

@@ -108,3 +108,12 @@ changelog:
 * added the "bloom_and_doom:cant_grow_on_planters" configured feature tag
 * saplings will no longer grow on planters
 -- 0.1.0 pre-release 2--
+
+* fixed Chompers not chomping
+* converted some audio files to mono
+* fixed some potted sprouts not growing into the baby plant they should
+* fixed the wrong sound being played when sprouts grow into baby plants
+* fixed the growing up sound not playing when baby plants grow up
+* renamed sound events
+* added sound to when a Pea, Frozen Pea, or Spore, hit a block
+* changed the sound when a player throws a Pea, Frozen Pea, or Spore

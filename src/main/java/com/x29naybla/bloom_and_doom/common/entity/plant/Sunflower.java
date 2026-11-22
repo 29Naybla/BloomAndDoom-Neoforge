@@ -20,7 +20,7 @@ public class Sunflower extends SolarPlant {
 
     //Goals and AI
     protected void registerGoals(){
-        this.goalSelector.addGoal(1, new PlantGenerateSunGoal(this, BnDSounds.SUNFLOWER_SUN.get()));
+        this.goalSelector.addGoal(1, new PlantGenerateSunGoal(this, BnDSounds.SUNFLOWER_GENERATE.get()));
         this.goalSelector.addGoal(2, new RandomLookAroundGoal(this));
     }
 

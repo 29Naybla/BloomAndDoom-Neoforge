@@ -66,13 +66,16 @@ public abstract class PlantProjectile extends ThrowableItemProjectile {
     protected void onHit(@NotNull HitResult result) {
         super.onHit(result);
         if (!this.level().isClientSide && shouldBreak == true) {
-            playSound(BnDSounds.SPLAT.get(), 0.25F, 1 / (this.getRandom().nextFloat() * 0.4F + 0.8F));
+            this.playSound(BnDSounds.PLANT_PROJECTILE_HIT.get(), 1F, 1.2F / (this.getRandom().nextFloat() * 0.2F + 0.9F));
             this.discard();
         }
     }
 
     @Override
     protected void onHitBlock(@NotNull BlockHitResult result){
+        super.onHitBlock(result);
+        this.playSound(BnDSounds.PLANT_PROJECTILE_HIT.get(), 1F, 1.2F / (this.getRandom().nextFloat() * 0.2F + 0.9F));
         this.level().broadcastEntityEvent(this, (byte)3);
+        this.discard();
     }
 }

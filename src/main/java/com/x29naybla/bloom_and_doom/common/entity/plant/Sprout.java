@@ -3,6 +3,7 @@ package com.x29naybla.bloom_and_doom.common.entity.plant;
 import com.x29naybla.bloom_and_doom.common.entity.Plant;
 import com.x29naybla.bloom_and_doom.common.entity.SproutVariant;
 import com.x29naybla.bloom_and_doom.common.registry.BnDItems;
+import com.x29naybla.bloom_and_doom.common.registry.BnDSounds;
 import com.x29naybla.bloom_and_doom.common.tag.BnDTags;
 import net.minecraft.Util;
 import net.minecraft.nbt.CompoundTag;
@@ -10,7 +11,6 @@ import net.minecraft.network.syncher.EntityDataAccessor;
 import net.minecraft.network.syncher.EntityDataSerializers;
 import net.minecraft.network.syncher.SynchedEntityData;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobSpawnType;
@@ -125,7 +125,7 @@ public class Sprout extends Plant {
                 plant.fudgePositionAfterSizeChange(this.getDimensions(this.getPose()));
                 plant.setAge(BABY_START_AGE);
                 plant.fromPlanter = true;
-                this.playSound(SoundEvents.TADPOLE_GROW_UP, 0.15F, 1.0F);
+                this.playSound(BnDSounds.PLANT_GROW.get(), 1.0F, 1.0F);
                 serverlevel.addFreshEntityWithPassengers(plant);
                 this.discard();
             }

@@ -194,10 +194,10 @@ public class PottedPlantItem extends PlantHolderItem {
                     Integer plant_id = stack.get(BnDDataComponents.SPROUT_VARIANT);
                     SproutVariant[] sproutVariant = Arrays.stream(SproutVariant.values()).filter(SproutVariant::accessibleRandom).toArray(SproutVariant[]::new);
                     SproutVariant randomVariant = Util.getRandom(sproutVariant, RandomSource.create());
-                    if (plant_id != null || SproutVariant.byId(plant_id).accessibleRandom()) {
-                        ((Sprout) plant).setVariant(SproutVariant.byId(plant_id));
-                    } else {
+                    if (plant_id == null) {
                         ((Sprout) plant).setVariant(randomVariant);
+                    } else {
+                        ((Sprout) plant).setVariant(SproutVariant.byId(plant_id));
                     }
                 }
                 if (stack.has(BnDDataComponents.HEALTH)) plant.setHealth(stack.get(BnDDataComponents.HEALTH));

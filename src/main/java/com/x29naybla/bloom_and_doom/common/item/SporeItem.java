@@ -1,7 +1,7 @@
 package com.x29naybla.bloom_and_doom.common.item;
 
 import com.x29naybla.bloom_and_doom.common.entity.projectile.SporeProjectile;
-import net.minecraft.sounds.SoundEvents;
+import com.x29naybla.bloom_and_doom.common.registry.BnDSounds;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.stats.Stats;
 import net.minecraft.world.InteractionHand;
@@ -18,21 +18,20 @@ public class SporeItem extends Item {
     }
 
     @Override
-    public @NotNull InteractionResultHolder<ItemStack> use(Level pLevel, Player pPlayer, @NotNull InteractionHand pUsedHand){
-        ItemStack itemStack = pPlayer.getItemInHand(pUsedHand);
-        pLevel.playSound(null, pPlayer.getX(), pPlayer.getY(), pPlayer.getZ(),
-                SoundEvents.SNOWBALL_THROW, SoundSource.NEUTRAL, 0.5F, 0.4F / (pLevel.getRandom().nextFloat() * 0.4F + 0.8F));
-        if(!pLevel.isClientSide){
-            SporeProjectile pea = new SporeProjectile(pLevel, pPlayer);
-            pea.shootFromRotation(pPlayer, pPlayer.getXRot(), pPlayer.getYRot(), 0.0F, 1.5F, 0F);
-            pLevel.addFreshEntity(pea);
+    public @NotNull InteractionResultHolder<ItemStack> use(Level level, Player player, @NotNull InteractionHand pUsedHand){
+        ItemStack itemStack = player.getItemInHand(pUsedHand);
+        level.playSound(null, player.getX(), player.getY(), player.getZ(), BnDSounds.PLANT_PROJECTILE_THROW.get(), SoundSource.PLAYERS, 1.0F, 1.0F / (level.getRandom().nextFloat() * 0.4F + 1.2F));
+        if(!level.isClientSide){
+            SporeProjectile pea = new SporeProjectile(level, player);
+            pea.shootFromRotation(player, player.getXRot(), player.getYRot(), 0.0F, 1.5F, 0F);
+            level.addFreshEntity(pea);
         }
 
-        pPlayer.awardStat(Stats.ITEM_USED.get(this));
-        if (!pPlayer.getAbilities().instabuild){
+        player.awardStat(Stats.ITEM_USED.get(this));
+        if (!player.getAbilities().instabuild){
             itemStack.shrink(1);
         }
 
-        return InteractionResultHolder.sidedSuccess(itemStack, pLevel.isClientSide());
+        return InteractionResultHolder.sidedSuccess(itemStack, level.isClientSide());
     }
 }

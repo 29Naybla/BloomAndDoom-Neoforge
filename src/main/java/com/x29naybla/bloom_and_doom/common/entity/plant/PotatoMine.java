@@ -28,7 +28,7 @@ public class PotatoMine extends ExplosivePlant {
 
     //Properties
     public PotatoMine(EntityType<? extends PotatoMine> entityType, Level level) {
-        super(entityType, level, BnDTags.Items.SUSTAINS_POTATO_MINES, BnDItems.POTATO_MINE_SEED_PACKET.toStack(), BnDItems.POTTED_POTATO_MINE.toStack(), 1, 180, BnDSounds.SPUDOW);
+        super(entityType, level, BnDTags.Items.SUSTAINS_POTATO_MINES, BnDItems.POTATO_MINE_SEED_PACKET.toStack(), BnDItems.POTTED_POTATO_MINE.toStack(), 1, 180, BnDSounds.POTATO_MINE_EXPLODE);
     }
 
     //Goals and AI

@@ -22,7 +22,7 @@ public class BnDVillagers {
     public static final Holder<VillagerProfession> GARDENER = VILLAGER_PROFESSIONS.register("gardener",
             () -> new VillagerProfession("gardener", holder -> holder.value() == GARDENER_POI.value(),
                     poiTypeHolder -> poiTypeHolder.value() == GARDENER_POI.value(), ImmutableSet.of(), ImmutableSet.of(),
-                    BnDSounds.GARDENER_WORK.get()));
+                    BnDSounds.VILLAGER_WORK_GARDENER.get()));
 
     public static void register(IEventBus eventBus) {
         POI_TYPES.register(eventBus);

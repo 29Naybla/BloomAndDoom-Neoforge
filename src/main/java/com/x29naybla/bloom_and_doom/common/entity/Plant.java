@@ -112,6 +112,14 @@ public class Plant extends TamableAnimal {
         return false;
     }
 
+    @Override
+    protected void ageBoundaryReached() {
+        super.ageBoundaryReached();
+        if (!this.isBaby()) {
+            this.playSound(BnDSounds.PLANT_GROW.get());
+        }
+    }
+
     public static AttributeSupplier.Builder createAttributes() {
         return Mob.createMobAttributes()
                 .add(Attributes.MOVEMENT_SPEED,-99)
@@ -197,7 +205,7 @@ public class Plant extends TamableAnimal {
             this.onPlanter = (this.level().getBlockEntity(this.blockPosition().below()) instanceof PlanterBlockEntity planter && planter.content.getStackInSlot(0).is(this.substrate));
             boolean onFlowerPot = (this.level().getBlockState(this.getOnPos()).is(CommonTags.Blocks.FLOWER_POTS));
 
-            if(this.fromPlanter && onPlanter && !onFlowerPot) {
+            if (this.fromPlanter && onPlanter && !onFlowerPot) {
                 if (this.isAlive() && !this.isBaby() && --this.packetTime <= 0) {
                     this.playSound(SoundEvents.CHICKEN_EGG, 1.0F, (this.random.nextFloat() - this.random.nextFloat()) * 0.2F + 1.0F);
                     if (this.seedPacket != null) this.spawnAtLocation(this.seedPacket);
@@ -223,7 +231,7 @@ public class Plant extends TamableAnimal {
                 }
             }
 
-            if(this.level().getBlockState(this.getOnPos()).is(Blocks.AIR) ||
+            if (this.level().getBlockState(this.getOnPos()).is(Blocks.AIR) ||
                     this.level().getBlockState(this.getOnPos()).is(Blocks.CAVE_AIR) ||
                     this.level().getBlockState(this.getOnPos()).is(Blocks.VOID_AIR)) {
                 this.expire(SoundEvents.ITEM_FRAME_REMOVE_ITEM);
@@ -258,10 +266,6 @@ public class Plant extends TamableAnimal {
     public boolean onRightSubstrate(BlockGetter reader, BlockPos pos) {
         return reader.getBlockState(pos.below()).is(BnDTags.Blocks.SUPPORTS_PLANTS) ||
                 (reader.getBlockEntity(pos.below()) instanceof PlanterBlockEntity planter && planter.content.getStackInSlot(0).is(this.substrate));
-    }
-
-    public void ageUp(int amount, boolean forced){
-        playSound(BnDSounds.PLANT_GROW.get());
     }
 
     public void expire(SoundEvent sound){

@@ -46,7 +46,7 @@ public class FrozenPeaProjectile extends PlantProjectile {
             entity.setTicksFrozen(280);
             entity.isFullyFrozen();
             this.level().broadcastEntityEvent(this, (byte)3);
-            playSound(BnDSounds.SPLAT.get(),0.25F, 1 / (this.getRandom().nextFloat() * 0.4F + 0.8F));
+            playSound(BnDSounds.PLANT_PROJECTILE_HIT.get(),0.25F, 1 / (this.getRandom().nextFloat() * 0.4F + 0.8F));
             shouldBreak = true;
         }
     }

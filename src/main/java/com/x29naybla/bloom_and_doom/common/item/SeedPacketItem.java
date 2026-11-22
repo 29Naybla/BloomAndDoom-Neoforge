@@ -104,7 +104,7 @@ public class SeedPacketItem extends PlantHolderItem {
                             itemStack.shrink(1);
                             context.getPlayer().getCooldowns().addCooldown(this, cooldown);
                             serverLevel.addFreshEntityWithPassengers(entity);
-                            level.playSound(null, entity.getX(), entity.getY(), entity.getZ(), BnDSounds.SEED_PACKER_PLANT.get(), SoundSource.BLOCKS, 0.75F, 0.8F);
+                            level.playSound(null, entity.getX(), entity.getY(), entity.getZ(), BnDSounds.SEED_PACKET_PLANT.get(), SoundSource.BLOCKS, 0.75F, 0.8F);
                             entity.gameEvent(GameEvent.ENTITY_PLACE, context.getPlayer());
                         }
                         if(!((context.getPlayer().isCreative() || onPlanter(level, blockpos)))){

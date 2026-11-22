@@ -92,7 +92,7 @@ public class Chomper extends Plant {
     }
 
     public boolean isChewing() {
-        return entityData.get(CHEWING) == 0;
+        return entityData.get(CHEWING) > 0;
     }
 
     public void startChewing() {

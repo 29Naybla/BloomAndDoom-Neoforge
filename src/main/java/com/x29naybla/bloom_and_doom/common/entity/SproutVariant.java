@@ -10,7 +10,7 @@ import java.util.Comparator;
 
 public enum SproutVariant  implements StringRepresentable {
     SUNFLOWER(0, "sunflower", true),
-    MARIGOLD(1, "marigold", false),
+    MARIGOLD(1, "marigold", true),
     PEASHOOTER(2, "peashooter", true),
     SNOW_PEA(3, "snow_pea", true),
     REPEATER(4, "repeater", true),
@@ -20,7 +20,7 @@ public enum SproutVariant  implements StringRepresentable {
     BONK_CHOY(8,"bonk_choy", true),
     SUN_SHROOM(9, "sun_shroom", true),
     PUFF_SHROOM(10, "puff_shroom", true),
-    DOOM_SHROOM(11, "doom_shroom", false),
+    DOOM_SHROOM(11, "doom_shroom", true),
     FUME_SHROOM(12, "fume_shroom", false),
     HYPNO_SHROOM(13, "hypno_shroom", false),
     JALAPENO(14, "jalapeno", false),

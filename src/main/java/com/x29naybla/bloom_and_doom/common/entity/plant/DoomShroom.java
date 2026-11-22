@@ -12,7 +12,7 @@ import org.jetbrains.annotations.NotNull;
 public class DoomShroom extends ExplosivePlant {
     //Properties
     public DoomShroom(EntityType<? extends DoomShroom> entityType, Level level) {
-        super(entityType, level, BnDTags.Items.SUSTAINS_DOOM_SHROOMS, BnDItems.DOOM_SHROOM_SEED_PACKET.toStack(), null, 4, 180, BnDSounds.DOOM);
+        super(entityType, level, BnDTags.Items.SUSTAINS_DOOM_SHROOMS, BnDItems.DOOM_SHROOM_SEED_PACKET.toStack(), null, 4, 180, BnDSounds.DOOM_SHROOM_EXPLODE);
         this.isMushroom = true;
     }
 
